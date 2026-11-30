@@ -7,14 +7,14 @@
 [![Latest release](https://img.shields.io/github/v/release/epifive/toolzen?style=flat-square&label=release&color=4f5bd5)](https://github.com/epifive/toolzen/releases/latest)
 [![GitHub stars](https://img.shields.io/github/stars/epifive/toolzen?style=flat-square&color=b5791b)](https://github.com/epifive/toolzen/stargazers)
 
-**[Docs & guide on epifive.com](https://www.epifive.com/blog/toolzen-open-source-online-tools-website-script?utm_source=github&utm_medium=readme&utm_campaign=toolzen)** · **[Live demo](https://toolzen-sand.vercel.app)** · **[Download the latest release](https://github.com/epifive/toolzen/releases/latest)**
+**[Docs & guide on epifive.com](https://www.epifive.com/blog/toolzen-open-source-online-tools-website-script?utm_source=github&utm_medium=readme&utm_campaign=toolzen)** · **[Live demo](https://toolzen-demo.epifive.com)** · **[Download the latest release](https://github.com/epifive/toolzen/releases/latest)**
 
 **Open-source, all-in-one online tools website — 156 tools for images, PDFs, text, developers,
 converters, SEO and calculators, with accounts, paid plans, ads, a blog and an admin panel.**
 Built with Next.js 16, React 19 and Tailwind CSS 4. Runs on a VPS, Docker, cPanel (Node.js) or
 Vercel, with MySQL/MariaDB or a zero-setup SQLite database.
 
-**Live demo:** https://toolzen-sand.vercel.app — log in with `demo@toolzen.app` / `demo12345`
+**Live demo:** https://toolzen-demo.epifive.com — log in with `demo@toolzen.app` / `demo12345`
 (the admin panel is read-only in the demo).
 
 ![Home page](marketing/final/screenshots/02-home.jpg)
